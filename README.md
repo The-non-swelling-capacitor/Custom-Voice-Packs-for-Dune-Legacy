@@ -27,6 +27,6 @@ If your language is missing from the menu, follow the [manual configuration inst
 
 Westwood Studios developed *Dune II*. Thanks to the Dune Legacy contributors for their work on the game engine.
 
-This is an unofficial fan project. It is independent of the Dune Legacy team and the rights holders of *Dune* and *Dune II*. No endorsement is implied.
+I made these voice packs for fun and share them free of charge with other Dune Legacy players. This is an unofficial, non-commercial fan project. It is independent of the Dune Legacy team and the rights holders of *Dune* and *Dune II*. No endorsement is implied.
 
 This repository provides voice packs and supporting files only. It does not include the game or replace the required original game data. All third-party trademarks and copyrighted material remain the property of their respective owners.
