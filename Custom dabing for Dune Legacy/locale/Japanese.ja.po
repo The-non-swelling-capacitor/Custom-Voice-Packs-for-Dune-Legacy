@@ -1,0 +1,14 @@
+# Japanese voice-only localization; English interface.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dune Legacy Japanese voice mod\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "LanguageFileExtension"
+msgstr "ENG"
+
+msgid "LanguagePakFiles"
+msgstr "ENGLISH.PAK,JAPANESE.PAK"
