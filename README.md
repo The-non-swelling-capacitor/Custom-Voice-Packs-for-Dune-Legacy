@@ -1,6 +1,6 @@
 # Custom Voice Packs for Dune Legacy
 
-Hear in-game announcements in **Czech, Italian, Japanese, or Russian** while keeping the interface and on-screen text in English. The intro, music, graphics, and sound effects stay unchanged.
+Hear in-game announcements in **Czech, English with an Italian accent, Japanese, or Russian in a “gopnik” style** while keeping the interface and on-screen text in English. The intro, music, graphics, and sound effects stay unchanged.
 
 **Tested with [Dune Legacy 0.98.6.6](https://dunelegacy.sourceforge.net/website/dune-legacy-0.98.6.6-released.html).** Compatibility with other versions is unconfirmed.
 
