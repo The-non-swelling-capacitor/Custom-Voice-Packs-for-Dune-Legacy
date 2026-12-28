@@ -1,0 +1,30 @@
+DUNE LEGACY - VOICE PACK INSTALLATION
+(English user interface)
+
+1. Close Dune Legacy.
+2. Extract the ZIP archive and copy the language-specific .PAK file
+   into the directory containing DuneLegacy.exe.
+3. Copy the supplied .po file from the archive's locale directory
+   into the game's existing locale directory, if provided.
+4. Launch the game, select the desired language in the language
+   settings, and restart the game if necessary.
+5. If the language does not appear in the settings, find the active
+   Dune Legacy.ini configuration file and change Language = en
+   to the language code of the installed voice pack
+   (for example, Language = ja for Japanese).
+   Then restart the game.
+
+Keep all original game .PAK archives and English.en.po unchanged.
+Back up any existing custom voice pack before replacing it.
+To revert to the original English voices, select English in the
+game settings or set Language = en in Dune Legacy.ini.
+
+These voice packs replace spoken in-game announcements while keeping
+the user interface, text and graphics in English. Intro animations,
+music and standard sound effects remain unchanged.
+
+The PAK and VOC file structures have been checked for compatibility
+with the supplied Dune Legacy installation. In-game playback has not
+been independently tested. Depending on the archive loading order,
+some shared voice clips may still play in English. If this happens,
+keep the original game files and report which announcements are affected.
